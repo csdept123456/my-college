@@ -2,7 +2,7 @@
 
 this is my first college repository
 <br>
-author : tejaswini(cse)
+author : tejaswini
 <html>
   <h1>book</h1>
   <p>twinkle twinkle little star<br>
